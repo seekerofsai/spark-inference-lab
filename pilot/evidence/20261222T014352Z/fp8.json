@@ -1,0 +1,21 @@
+{
+  "config": {
+    "model": "models/Qwen3-1.7B",
+    "dtype": "bfloat16",
+    "seed": 311,
+    "gpu_memory_utilization": 0.15,
+    "quantization": "fp8",
+    "max_model_len": 12288,
+    "max_num_seqs": 8,
+    "max_num_batched_tokens": 8192,
+    "kv_cache_memory_bytes": 6442450944,
+    "enable_prefix_caching": true,
+    "enforce_eager": true,
+    "generation_config": "vllm"
+  },
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "vllm": "0.24.0+092c4842.dev",
+  "torch": "2.13.0a0+9186a08b2c.nv26.07",
+  "gpu": "NVIDIA GB10",
+  "repeats": 3
+}

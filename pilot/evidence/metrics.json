@@ -1,0 +1,160 @@
+{
+  "base": {
+    "n": 192,
+    "unique": 64,
+    "seconds": 7.173815064990777,
+    "tokens": 10338,
+    "generated": 1731,
+    "cached": 2880,
+    "correct": 81,
+    "accuracy": 0.421875,
+    "hit": 0.2785838653511317,
+    "request_hit": 0.875,
+    "escalated": 0,
+    "truncated": 67,
+    "unstable": 3,
+    "requests_s": 26.764001895865274,
+    "output_s": 241.29420459241035,
+    "by_repeat_rps": [
+      26.6584692876138,
+      26.814945145954237,
+      26.819219493775357
+    ],
+    "by_task": {
+      "dispatch": 0.6875,
+      "filter": 0,
+      "inventory": 0,
+      "lookup": 1
+    }
+  },
+  "fp8": {
+    "n": 192,
+    "unique": 64,
+    "seconds": 4.723899867996806,
+    "tokens": 10338,
+    "generated": 1704,
+    "cached": 2880,
+    "correct": 81,
+    "accuracy": 0.421875,
+    "hit": 0.2785838653511317,
+    "request_hit": 0.875,
+    "escalated": 0,
+    "truncated": 57,
+    "unstable": 0,
+    "requests_s": 40.64438395503471,
+    "output_s": 360.7189076009331,
+    "by_repeat_rps": [
+      40.52932832709528,
+      40.789214138782484,
+      40.615470852641074
+    ],
+    "by_task": {
+      "dispatch": 0.6875,
+      "filter": 0,
+      "inventory": 0,
+      "lookup": 1
+    }
+  },
+  "small": {
+    "n": 192,
+    "unique": 64,
+    "seconds": 3.1763916239870014,
+    "tokens": 10338,
+    "generated": 1002,
+    "cached": 2880,
+    "correct": 63,
+    "accuracy": 0.328125,
+    "hit": 0.2785838653511317,
+    "request_hit": 0.875,
+    "escalated": 0,
+    "truncated": 38,
+    "unstable": 3,
+    "requests_s": 60.445947077206405,
+    "output_s": 315.4522863091709,
+    "by_repeat_rps": [
+      59.930216711709704,
+      61.365839844862464,
+      60.06246075557432
+    ],
+    "by_task": {
+      "dispatch": 0.3125,
+      "filter": 0,
+      "inventory": 0,
+      "lookup": 1
+    }
+  },
+  "route": {
+    "n": 192,
+    "unique": 64,
+    "seconds": 10.142669118009508,
+    "tokens": 15666,
+    "generated": 2493,
+    "cached": 4032,
+    "correct": 63,
+    "accuracy": 0.328125,
+    "hit": 0.257372654155496,
+    "request_hit": 0.8333333333333334,
+    "escalated": 96,
+    "truncated": 67,
+    "unstable": 3,
+    "requests_s": 18.929928381384475,
+    "output_s": 245.79328882703902,
+    "by_repeat_rps": [
+      18.887507019697185,
+      19.06033023995464,
+      18.84333326195373
+    ],
+    "by_task": {
+      "dispatch": 0.3125,
+      "filter": 0,
+      "inventory": 0,
+      "lookup": 1
+    }
+  },
+  "cold": {
+    "n": 48,
+    "unique": 16,
+    "seconds": 26.166538845034665,
+    "tokens": 407520,
+    "generated": 144,
+    "cached": 0,
+    "correct": 12,
+    "accuracy": 0.25,
+    "hit": 0.0,
+    "request_hit": 0,
+    "escalated": 0,
+    "truncated": 0,
+    "unstable": 0,
+    "requests_s": 1.8344038653437893,
+    "output_s": 5.503211596031368,
+    "by_repeat_rps": [
+      1.8379886621789379,
+      1.8313131169464194,
+      1.8339221515188613
+    ],
+    "by_task": {}
+  },
+  "reuse": {
+    "n": 48,
+    "unique": 16,
+    "seconds": 7.719387996010482,
+    "tokens": 407520,
+    "generated": 144,
+    "cached": 304896,
+    "correct": 12,
+    "accuracy": 0.25,
+    "hit": 0.7481743227326266,
+    "request_hit": 0.75,
+    "escalated": 0,
+    "truncated": 0,
+    "unstable": 0,
+    "requests_s": 6.218109521740228,
+    "output_s": 18.654328565220684,
+    "by_repeat_rps": [
+      6.236609835450246,
+      6.226768367481823,
+      6.19113481111154
+    ],
+    "by_task": {}
+  }
+}

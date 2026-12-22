@@ -1,0 +1,62 @@
+{
+  "as_of": "2026-12-22",
+  "rental": "https://www.sayob.com/pricing/",
+  "source": "https://developers.openai.com/api/docs/pricing",
+  "rates": {
+    "GPT-6.3 Astra": [
+      8,
+      0.4,
+      10,
+      40
+    ],
+    "GPT-6.2 Sol": [
+      2,
+      0.1,
+      2.5,
+      10
+    ]
+  },
+  "billing": {
+    "hours": 730,
+    "gpus": 1,
+    "reserved_month_eur": 350,
+    "usd_per_eur": 1.1,
+    "ops_month": 300,
+    "variable_busy_hour": 0.05,
+    "input_factor": 1,
+    "output_factor": 1,
+    "batch_rate_factor": 0.5
+  },
+  "workloads": {
+    "Steady": {
+      "agent_share": 0.1,
+      "reuse_sessions": 1,
+      "api_read": 0.7,
+      "api_write": 0.3,
+      "peak": 1,
+      "window": 1,
+      "headroom": 0.2,
+      "requests": 1000000
+    },
+    "Bursty": {
+      "agent_share": 0.1,
+      "reuse_sessions": 0.5,
+      "api_read": 0.35,
+      "api_write": 0.25,
+      "peak": 6,
+      "window": 1,
+      "headroom": 0.2,
+      "requests": 1000000
+    },
+    "Batch": {
+      "agent_share": 0.1,
+      "reuse_sessions": 0,
+      "api_read": 0,
+      "api_write": 0,
+      "peak": 1,
+      "window": 0.5,
+      "headroom": 0.05,
+      "requests": 1000000
+    }
+  }
+}
